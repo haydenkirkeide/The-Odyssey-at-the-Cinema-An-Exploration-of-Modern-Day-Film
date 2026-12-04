@@ -99,7 +99,7 @@ code { font-size: 0.9em; background: var(--panel); padding: 0 4px; border-radius
 .axis .tick line.grid { stroke: var(--grid); }
 .axis-label { fill: var(--ink-2); font-size: 12px; }
 .median-line { fill: none; stroke: var(--ink); stroke-width: 2; }
-.dot { stroke: var(rgba(45, 52, 64, 0.6)); stroke-width: 0.6; }
+.dot { stroke: #202830; stroke-width: 1px; }
 .bar { cursor: pointer; }
 .bar-label { fill: var(--ink); font-size: 12px; font-weight: 600; }
 .partial-label { fill: var(--ink-2); font-size: 11px; }

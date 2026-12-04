@@ -15,3 +15,7 @@ Drag and drop the dataset (`TMDB_2016plus.csv`) into the `/data` folder.
 - To run it on `localhost`, open a new terminal and run `python3 -m http.server 8000`.
 - Copy and paste the `localhost` address with `/8000` appended at the end into a Chrome browser to view the full scrollytelling website. 
 - You can also command click the `[::]` in the terminal and it will open in VSCode's integrated browser. 
+
+You can find the GitHub repository link here: https://github.com/haydenkirkeide/The-Odyssey-at-the-Cinema-An-Exploration-of-Modern-Day-Film
+
+**If you run into any issues getting the path to load, please contact me at haydenkirkeide@gmail.com or HLK21@fsu.edu.**

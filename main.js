@@ -315,7 +315,7 @@ const STEPS = [
     });
     setAxes({ x: xBand, band: true, xTitle: "Release year" });
   },
-  // Step 4: Runtime by year, with the median line
+  // Step 4: Runtime by year w/ median line
   () => {
     xBand.domain(stats.filmYears).range([0, width]);
     yLin.domain([40, d3.max(films, d => d.runtime)]).nice().range([height, 0]);
@@ -324,7 +324,7 @@ const STEPS = [
       d.ty = yLin(d.runtime);
       d.tr = 2;
       d.tfill = TIER_COLORS[d.tier];
-      d.topacity = 0.5;
+      d.topacity = 1;
     });
     setAxes({ x: xBand, y: yLin, band: true, xTitle: "Release year", yTitle: "Runtime (minutes)" });
     const med = stats.filmYears
@@ -348,7 +348,7 @@ function scatterRuntimeRating() {
     d.ty = yLin(d.rating);
     d.tr = rVotes(d.votes);
     d.tfill = TIER_COLORS[d.tier];
-    d.topacity = 0.7;
+    d.topacity = 1;
   });
   setAxes({ x: xLin, y: yLin, xTitle: "Runtime (minutes)", yTitle: "IMDb rating" });
   gDots.selectAll("circle").sort((a, b) => d3.descending(a.votes, b.votes)); // smaller dots on top
